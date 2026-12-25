@@ -7,6 +7,7 @@
 | 规则 | 适用场景 | 规则原文 |
 | --- | --- | --- |
 | 归档仓库的 README 头部提示 | 准备将 GitHub 仓库设为归档（Archive）状态时 | [rules/archive-readme.md](rules/archive-readme.md) |
+| 项目 README 编写标准 | 新建或重构仓库 README，引用标准仓库 `Best-README-Template` 作为模板基准时 | [rules/readme-standard.md](rules/readme-standard.md) |
 
 ## 使用方式
 
@@ -15,6 +16,7 @@
 
   ```text
   https://raw.githubusercontent.com/Zerin-emm/GitHub-Rules/main/rules/archive-readme.md
+  https://raw.githubusercontent.com/Zerin-emm/GitHub-Rules/main/rules/readme-standard.md
   ```
 
   注意链接中使用分支名 `main`，不要锁定到某个 commit 哈希，这样规则更新后所有引用处自动获取最新版。
