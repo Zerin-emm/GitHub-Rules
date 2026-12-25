@@ -46,3 +46,16 @@ English（仅当仓库存在英文 README 时；没有则忽略）：
 2. **再执行归档**：最后才去 GitHub 仓库设置中点击 Archive。
    - 原因：GitHub 仓库一旦被归档（Archive）会变为**只读**，归档后无法再直接推送提交修改 README。
    - 如果仓库已经被归档：需要临时取消归档（Unarchive）→ 推送 README 警告块 → 再次归档。
+
+## 接入 Agent（复制即用指令）
+
+将下面整段指令复制到 Agent 的全局规则文件（如 `AGENTS.md`）或系统提示词中即可生效（不要只复制裸链接）：
+
+```markdown
+关于 GitHub 归档仓库 README 规则
+当用户要求归档某个 GitHub 仓库、给已归档仓库补充 README 提示，或准备将仓库设为只读归档状态时，严格执行以下流程：
+1. 先通过网页抓取/文件读取工具获取规则最新原文：https://raw.githubusercontent.com/Zerin-emm/GitHub-Rules/main/rules/archive-readme.md
+2. 获取成功后，逐条按原文规定的模板格式、插入位置和中英文条件修改 README；仅当仓库存在英文 README（如 README.en.md）时才同步插入英文警告块，且位置在标题正下方。
+3. 若链接读取失败或内容为空，停止操作并向用户说明原因，禁止凭记忆编造警告格式、归档原因或替代方案。
+4. 时序硬约束：先将修改后的 README 提交并推送（提交信息使用 docs: …），再执行 GitHub 归档（Archive）；若仓库已经是只读归档状态无法推送，先向用户确认后临时取消归档，完成推送后再重新归档。
+```
