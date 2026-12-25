@@ -46,10 +46,6 @@
 
 ```markdown
 关于项目 README 编写标准
-当用户要求新建 README、重写 README、按统一标准整理 README 或检查 README 规范性时，严格执行以下流程：
-1. 先通过工具获取规则最新原文：https://raw.githubusercontent.com/Zerin-emm/GitHub-Rules/main/rules/readme-standard.md
-2. 按规则原文指引，继续从规则内给出的 raw 地址读取标准仓库 Best-README-Template 的最新 README.md（需要英文版时同时读取 README.en.md），不要凭记忆默写模板结构。
-3. 按规则套用模板：全局替换占位符为真实仓库路径，检查并替换网站/演示链接与 Logo/截图路径，保护目标仓库原有 README 的有效内容；遇到关键信息缺失时先询问用户，不要编造功能参数。
-4. 若规则文件或标准模板链接读取失败，暂停执行并明确告知用户失败的链接与原因。
-5. 完成修改后同步检查目录锚点和中英文内容一致性；执行 Git 提交时提交信息使用 docs: …。
+请在新建或修改仓库 README 时，先读取并严格遵守以下规则，并通过规则内链接获取最新模板（若读取失败请先告知我）：
+https://raw.githubusercontent.com/Zerin-emm/GitHub-Rules/main/rules/readme-standard.md
 ```
